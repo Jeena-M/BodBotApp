@@ -31,7 +31,7 @@ public class AWSRecommendationClient {
     private AmazonPersonalize personalizeClient;
 
     public AWSRecommendationClient() {
-        BasicAWSCredentials awsCreds = new BasicAWSCredentials("AKIA2UC27SJKNO3B2QED", "sY0jpJToBIDep0HJ1uSNRa+/0Z2drM0YQkWzf/xz");
+        //BasicAWSCredentials awsCreds = new BasicAWSCredentials("AKIA2UC27SJKNO3B2QED", "sY0jpJToBIDep0HJ1uSNRa+/0Z2drM0YQkWzf/xz");
         this.personalizeRuntimeClient = AmazonPersonalizeRuntimeClientBuilder.standard()
         .withRegion("us-east-2").withCredentials(new AWSStaticCredentialsProvider(awsCreds)).build();
         this.s3Client = AmazonS3ClientBuilder.standard().withRegion("us-east-2").withCredentials(new 
